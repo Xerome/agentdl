@@ -88,6 +88,7 @@ agentdl/
 ├── SKILL.md                      # the skill: YAML frontmatter (name, description) + English instructions
 ├── README.md                     # this file (English project docs)
 ├── README.zh-CN.md               # Chinese docs
+├── LICENSE                       # MIT License
 ├── scripts/
 │   └── fast_download.py          # probe → aria2c download (terminal progress) → checksum
 └── references/
@@ -101,4 +102,6 @@ are loaded only when needed.
 
 ## License / third-party
 
-`aria2c` is not bundled here; install it separately (GPLv2+, keep its `COPYING` if redistributing).
+This project is released under the [MIT License](LICENSE).
+
+Third-party: `aria2c` is not bundled here; install it separately (GPLv2+, keep its `COPYING` if redistributing).
