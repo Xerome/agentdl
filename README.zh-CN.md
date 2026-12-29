@@ -89,7 +89,7 @@ agentdl/
 ├── SKILL.md                      # skill 本体（英文）
 ├── README.md                     # 英文说明文档
 ├── README.zh-CN.md               # 中文说明（本文件）
-├── LICENSE                       # Apache License 2.0
+├── LICENSE                       # MIT 许可证
 ├── scripts/
 │   └── fast_download.py          # 探测 → aria2c 下载（终端进度）→ 校验
 └── references/
@@ -107,6 +107,6 @@ agentdl/
 
 ## 第三方说明
 
-本项目采用 [Apache License 2.0](LICENSE)。
+本项目采用 [MIT 许可证](LICENSE)。
 
 第三方：本仓库不打包 `aria2c`，需单独安装（GPLv2+；若再分发其目录请保留 `COPYING`）。
