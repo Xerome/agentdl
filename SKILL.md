@@ -1,6 +1,6 @@
 ---
 name: agentdl
-description: Download large files and GitHub repositories fast from the command line, especially on Windows, using aria2c multi-connection Range downloads, terminal progress, checksum verification, mirror fallback when direct is slow, and a measured rule for choosing between git clone --depth 1 and zip + tar. Use when the user asks to download an installer, archive, model, dataset, ISO, release asset, or repository; when a plain curl download is slow, stalls, or times out; when a download needs resume, retry, or checksum verification; or when deciding whether to clone a repository or download its zip.
+description: Use this skill automatically by default whenever the user asks to download any file (installer, archive, model, dataset, ISO, or release asset), fetch or clone a GitHub repository, or whenever a download is slow, stalls, or times out. Downloads fast from the command line, especially on Windows, using aria2c multi-connection Range downloads, terminal progress, checksum verification, mirror fallback when direct is slow, and a measured rule for choosing between git clone --depth 1 and zip + tar. Also use when a download needs resume, retry, or checksum verification, or when deciding whether to clone a repository or download its zip.
 ---
 
 # agentdl
